@@ -64,3 +64,4 @@ C:\ti\helpme_gabi\HelpMeGabi.Api\obj\Release\net10.0\ref\HelpMeGabi.Api.dll
 C:\ti\helpme_gabi\HelpMeGabi.Api\bin\Release\net10.0\Microsoft.AspNetCore.DataProtection.EntityFrameworkCore.dll
 C:\ti\helpme_gabi\HelpMeGabi.Api\bin\Release\net10.0\Npgsql.dll
 C:\ti\helpme_gabi\HelpMeGabi.Api\bin\Release\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\ti\helpme_gabi\HelpMeGabi.Api\obj\Release\net10.0\HelpMeGabi.Api.sourcelink.json

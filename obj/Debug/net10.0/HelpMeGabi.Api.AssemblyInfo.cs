@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HelpMeGabi.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ee5314ad330e0124c82890dc8a270764b79e8dab")]
 [assembly: System.Reflection.AssemblyProductAttribute("HelpMeGabi.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HelpMeGabi.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
